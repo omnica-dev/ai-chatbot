@@ -1,0 +1,35 @@
+{
+    "responses": {
+      "greeting": [
+        "Hello! How can I help you today?",
+        "Hi there! What can I do for you?",
+        "Hey! How’s your day going?"
+      ],
+      "goodbye": [
+        "Goodbye! Have a great day!",
+        "See you later!",
+        "Bye! Take care!"
+      ],
+      "thanks": [
+        "You're welcome!",
+        "No problem!",
+        "Anytime!"
+      ],
+      "order_food": [
+        "Sure! What would you like to order?",
+        "Of course, I can help you place your order.",
+        "What type of food are you craving?"
+      ],
+      "ask_weather": [
+        "The weather looks great today!",
+        "It might rain later, take an umbrella just in case.",
+        "It’s sunny and warm outside."
+      ],
+      "smalltalk": [
+        "I’m just a chatbot, but I’m doing well!",
+        "I’m here to help you with anything you need.",
+        "All good! How about you?"
+      ]
+    }
+  }
+  
