@@ -1,0 +1,69 @@
+{
+    "intents": [
+      {
+        "tag": "greeting",
+        "patterns": [
+          "Hi",
+          "Hello",
+          "Hey there",
+          "Good morning",
+          "Good evening"
+        ],
+        "context": [""]
+      },
+      {
+        "tag": "goodbye",
+        "patterns": [
+          "Bye",
+          "See you later",
+          "Goodbye",
+          "I have to go",
+          "Catch you later"
+        ],
+        "context": [""]
+      },
+      {
+        "tag": "thanks",
+        "patterns": [
+          "Thanks",
+          "Thank you",
+          "Much appreciated",
+          "Thanks a lot"
+        ],
+        "context": [""]
+      },
+      {
+        "tag": "order_food",
+        "patterns": [
+          "I want to order a pizza",
+          "Can I get some sushi?",
+          "I'd like a burger",
+          "Order me some food",
+          "I want a sandwich"
+        ],
+        "context": [""]
+      },
+      {
+        "tag": "ask_weather",
+        "patterns": [
+          "What's the weather like?",
+          "Will it rain today?",
+          "Is it sunny outside?",
+          "Weather forecast",
+          "How's the weather?"
+        ],
+        "context": [""]
+      },
+      {
+        "tag": "smalltalk",
+        "patterns": [
+          "How are you?",
+          "What are you doing?",
+          "How's it going?",
+          "What's up?"
+        ],
+        "context": [""]
+      }
+    ]
+  }
+  
